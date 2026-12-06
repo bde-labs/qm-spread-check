@@ -1,0 +1,186 @@
+{
+  "loans": [
+    {
+      "id": "f-spread",
+      "threshold_year": 2026,
+      "lien": "first",
+      "manufactured_home": false,
+      "loan_amount": "300000.00",
+      "apr": "8.250",
+      "apor": "6.000",
+      "rate": {
+        "type": "fixed",
+        "rate": "8.250"
+      },
+      "features": {
+        "negative_amortization": false,
+        "interest_only": false,
+        "balloon": false,
+        "graduated_payment": false,
+        "single_payment": false
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-01"
+    },
+    {
+      "id": "f-negam",
+      "threshold_year": 2026,
+      "lien": "first",
+      "manufactured_home": false,
+      "loan_amount": "300000.00",
+      "apr": "7.000",
+      "apor": "6.000",
+      "rate": {
+        "type": "fixed",
+        "rate": "7.000"
+      },
+      "features": {
+        "negative_amortization": true,
+        "interest_only": false,
+        "balloon": false,
+        "graduated_payment": false,
+        "single_payment": false
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-01"
+    },
+    {
+      "id": "f-io",
+      "threshold_year": 2026,
+      "lien": "first",
+      "manufactured_home": false,
+      "loan_amount": "300000.00",
+      "apr": "7.000",
+      "apor": "6.000",
+      "rate": {
+        "type": "fixed",
+        "rate": "7.000"
+      },
+      "features": {
+        "negative_amortization": false,
+        "interest_only": true,
+        "balloon": false,
+        "graduated_payment": false,
+        "single_payment": false
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-01"
+    },
+    {
+      "id": "f-balloon",
+      "threshold_year": 2026,
+      "lien": "first",
+      "manufactured_home": false,
+      "loan_amount": "300000.00",
+      "apr": "7.000",
+      "apor": "6.000",
+      "rate": {
+        "type": "fixed",
+        "rate": "7.000"
+      },
+      "features": {
+        "negative_amortization": false,
+        "interest_only": false,
+        "balloon": true,
+        "graduated_payment": false,
+        "single_payment": false
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-01"
+    },
+    {
+      "id": "f-graduated",
+      "threshold_year": 2026,
+      "lien": "first",
+      "manufactured_home": false,
+      "loan_amount": "300000.00",
+      "apr": "7.000",
+      "apor": "6.000",
+      "rate": {
+        "type": "fixed",
+        "rate": "7.000"
+      },
+      "features": {
+        "negative_amortization": false,
+        "interest_only": false,
+        "balloon": false,
+        "graduated_payment": true,
+        "single_payment": false
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-01"
+    },
+    {
+      "id": "f-single",
+      "threshold_year": 2026,
+      "lien": "first",
+      "manufactured_home": false,
+      "loan_amount": "300000.00",
+      "apr": "7.000",
+      "apor": "6.000",
+      "rate": {
+        "type": "fixed",
+        "rate": "7.000"
+      },
+      "features": {
+        "negative_amortization": false,
+        "interest_only": false,
+        "balloon": false,
+        "graduated_payment": false,
+        "single_payment": true
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-01"
+    },
+    {
+      "id": "f-term",
+      "threshold_year": 2026,
+      "lien": "first",
+      "manufactured_home": false,
+      "loan_amount": "300000.00",
+      "apr": "7.000",
+      "apor": "6.000",
+      "rate": {
+        "type": "fixed",
+        "rate": "7.000"
+      },
+      "features": {
+        "negative_amortization": false,
+        "interest_only": false,
+        "balloon": false,
+        "graduated_payment": false,
+        "single_payment": false
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-02"
+    },
+    {
+      "id": "f-arm",
+      "threshold_year": 2026,
+      "lien": "first",
+      "manufactured_home": false,
+      "loan_amount": "300000.00",
+      "apr": "6.000",
+      "apor": "6.000",
+      "rate": {
+        "type": "arm",
+        "initial_rate": "5.000",
+        "first_change_payment": 36,
+        "change_every_payments": 12,
+        "first_cap": "2.000",
+        "periodic_cap": "2.000",
+        "lifetime_max": "12.000"
+      },
+      "features": {
+        "negative_amortization": false,
+        "interest_only": false,
+        "balloon": false,
+        "graduated_payment": false,
+        "single_payment": false
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-01",
+      "declared_max_rate_5yr": "5.000"
+    }
+  ]
+}
