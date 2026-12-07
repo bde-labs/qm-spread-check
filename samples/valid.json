@@ -1,0 +1,114 @@
+{
+  "loans": [
+    {
+      "id": "v-safe",
+      "threshold_year": 2026,
+      "lien": "first",
+      "manufactured_home": false,
+      "loan_amount": "300000.00",
+      "apr": "7.000",
+      "apor": "6.000",
+      "rate": {
+        "type": "fixed",
+        "rate": "7.000"
+      },
+      "features": {
+        "negative_amortization": false,
+        "interest_only": false,
+        "balloon": false,
+        "graduated_payment": false,
+        "single_payment": false
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-01"
+    },
+    {
+      "id": "v-presumption",
+      "threshold_year": 2026,
+      "lien": "first",
+      "manufactured_home": false,
+      "loan_amount": "300000.00",
+      "apr": "7.800",
+      "apor": "6.000",
+      "rate": {
+        "type": "fixed",
+        "rate": "7.800"
+      },
+      "features": {
+        "negative_amortization": false,
+        "interest_only": false,
+        "balloon": false,
+        "graduated_payment": false,
+        "single_payment": false
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-01"
+    },
+    {
+      "id": "v-cat-c",
+      "threshold_year": 2026,
+      "lien": "first",
+      "manufactured_home": false,
+      "loan_amount": "70000.00",
+      "apr": "10.000",
+      "apor": "6.000",
+      "rate": {
+        "type": "fixed",
+        "rate": "10.000"
+      },
+      "features": {
+        "negative_amortization": false,
+        "interest_only": false,
+        "balloon": false,
+        "graduated_payment": false,
+        "single_payment": false
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-01"
+    },
+    {
+      "id": "v-mh-d",
+      "threshold_year": 2026,
+      "lien": "first",
+      "manufactured_home": true,
+      "loan_amount": "120000.00",
+      "apr": "9.500",
+      "apor": "6.000",
+      "rate": {
+        "type": "fixed",
+        "rate": "9.500"
+      },
+      "features": {
+        "negative_amortization": false,
+        "interest_only": false,
+        "balloon": false,
+        "graduated_payment": false,
+        "single_payment": false
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-01"
+    },
+    {
+      "id": "v-second",
+      "threshold_year": 2026,
+      "lien": "subordinate",
+      "manufactured_home": false,
+      "loan_amount": "90000.00",
+      "apr": "8.000",
+      "apor": "6.000",
+      "rate": {
+        "type": "fixed",
+        "rate": "8.000"
+      },
+      "features": {
+        "negative_amortization": false,
+        "interest_only": false,
+        "balloon": false,
+        "graduated_payment": false,
+        "single_payment": false
+      },
+      "first_full_period_start": "2026-04-01",
+      "term_end": "2056-04-01"
+    }
+  ]
+}
